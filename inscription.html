@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="inscription.html">Inscription</a>
+        <a href="tableau.html">Tableau des inscrits</a>
+    </nav>
+
+    <h1>Formulaire d'inscription</h1>
+
+    <p class="description">
+        Inscrivez-vous sur notre plateforme afin d'obtenir les dernières tendances
+        dans le domaine du développement web
+    </p>
+
+    <form>
+
+        <fieldset>
+            <legend>Informations personnelles</legend>
+
+            <label>Prénom</label>
+            <input type="text">
+
+            <label>Nom</label>
+            <input type="text">
+
+            <label>Email</label>
+            <input type="email">
+
+            <label>Sexe</label>
+            <div class="radio">
+                <label>
+                    <input type="radio" name="sexe"> : Homme
+                </label>
+
+                <label>
+                    <input type="radio" name="sexe">: Femme
+                </label>
+            </div>
+
+            <label>Adresse</label>
+            <select>
+                <option>Dakar</option>
+                <option>Thiès</option>
+                <option>Saint-Louis</option>
+            </select>
+
+            <label>Photo de profil</label>
+            <input type="file">
+        </fieldset>
+
+        <fieldset>
+            <legend>Coordonnées</legend>
+
+            <label>Numéro de téléphone</label>
+            <input type="text" placeholder="+221 77 800 00 00">
+
+            <label>Ce numéro est-il sur Whatsapp ?</label>
+            <label>Ce numéro est-il sur Whatsapp :</label>
+
+            <div class="radio">
+                <label>
+                    <input type="radio" name="whatsapp"> : Oui
+                </label>
+
+                <label>
+                    <input type="radio" name="whatsapp"> : Non
+                </label>
+            </div>
+        </fieldset>
+
+        <button type="submit">Envoyer</button>
+
+    </form>
+
+</body>
+
+</html>
